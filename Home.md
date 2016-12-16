@@ -16,4 +16,15 @@ So what you first want to do is create a working Github repository and make it s
 > - You're done! Clone the repository, checkout to a different branch (usually Development if you are coding) and commit changes there first to check everything is good
 > - If it is good, you can submit a pull request and merge all the changes to the Master branch
 
+Setting Up Heorku
+-------------
+This is where you'll be deploying your Github code to host.  There are a few things that need to be done to configure Heroku to work with Laravel.
 
+> **Steps:**
+
+> - Go to your Heroku dashboard and create a new NodeJS/PHP app
+> - Go to **Settings** and make sure the NodeJS and PHP buildpacks are added
+> - To edit variables, click reveal config vars and add your variables.  This can include DATA_BASE URL, CACHE_DRIVER, APP_KEY, and optionally your Google Analytics (ANALYTICS_PROVIDER, ANALYTICS_TRACKING_ID) variables and values
+> - Configure Domain and Certificates section so that your website (ie puppiesandfluffies.com) points to the correct heroku DNS target (in our case laravel-db.herokuapp.com).  The website provider (GoDaddy, HostGator, etc) also needs to be configured to point to the heroku target
+> - In **Overview**, add Heroku-postgress to the addons (for the Database)
+> - In **Deploy**, connect the Github repository to the Heroku app, and configure automatic deployment for the specific branch (Master, Development).  Also do a manual deploy to see what your code outputs, and to also get the URL from the deploy itself.  Manual and auto deploys both deploy to the same URL.
