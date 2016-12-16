@@ -16,7 +16,7 @@ So what you first want to do is create a working Github repository and make it s
 > - You're done! Clone the repository, checkout to a different branch (usually Development if you are coding) and commit changes there first to check everything is good
 > - If it is good, you can submit a pull request and merge all the changes to the Master branch
 
-Setting Up Heorku
+Setting Up Heroku
 -------------
 This is where you'll be deploying your Github code to host.  There are a few things that need to be done to configure Heroku to work with Laravel.
 
@@ -28,3 +28,13 @@ This is where you'll be deploying your Github code to host.  There are a few thi
 > - Configure Domain and Certificates section so that your website (ie puppiesandfluffies.com) points to the correct heroku DNS target (in our case laravel-db.herokuapp.com).  The website provider (GoDaddy, HostGator, etc) also needs to be configured to point to the heroku target
 > - In **Overview**, add Heroku-postgress to the addons (for the Database)
 > - In **Deploy**, connect the Github repository to the Heroku app, and configure automatic deployment for the specific branch (Master, Development).  Also do a manual deploy to see what your code outputs, and to also get the URL from the deploy itself.  Manual and auto deploys both deploy to the same URL.
+
+Clearing up the Postgress Database
+-------------
+
+Assuming Heroku CLI is installed:
+
+> - Login to Heroku in command line
+> - heroku run --app NAMEOFAPP php artisan migrate:reset
+> - heroku run --app NAMEOFAPP php artisan migrate
+> - heroku run --app NAMEOFAPP php artisan db:seed
