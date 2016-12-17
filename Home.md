@@ -5,9 +5,13 @@ Welcome to the Puppies & Fluffies Wiki
 Setting Up Github
 -------------
 
-So what you first want to do is create a working Github repository and make it so that the developers have access to it to be able to update and push commits.  You also want to **lock** direct merging and pushing into the main branch to prevent errors from affecting the main website
+Here are the basic steps to follow:
 
-> **Steps:**
+> Step 1: Create a working Github repository
+> Step 2: Create a branch for developers or give access to developers to be able to update and push commits
+> Step 3: Anyone who has access to Github should not be able to directly merge or push into the main branch - this will prevent errors from reaching main website
+
+> **Follow the steps below to obtain all code/ branches set up:**
 
 > - Fork this repository (so you get all the code/branches already set up)
 > - Go to <i class="icon-cog"></i> **Settings** -> Branches and protect the master branch
@@ -38,3 +42,5 @@ Assuming Heroku CLI is installed:
 > - heroku run --app NAMEOFAPP php artisan migrate:reset
 > - heroku run --app NAMEOFAPP php artisan migrate
 > - heroku run --app NAMEOFAPP php artisan db:seed
+
+Installation link to Heroku CLI: https://devcenter.heroku.com/articles/heroku-cli 
