@@ -7,9 +7,9 @@ Setting Up Github
 
 Here are the basic steps to follow:
 
-> Step 1: Create a working Github repository
-> Step 2: Create a branch for developers or give access to developers to be able to update and push commits
-> Step 3: Anyone who has access to Github should not be able to directly merge or push into the main branch - this will prevent errors from reaching main website
+> - Step 1: Create a working Github repository
+> - Step 2: Create a branch for developers or give access to developers to be able to update and push commits
+> - Step 3: Anyone who has access to Github should not be able to directly merge or push into the main branch - this will prevent errors from reaching main website
 
 > **Follow the steps below to obtain all code/ branches set up:**
 
