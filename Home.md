@@ -5,7 +5,7 @@ Welcome to the Puppies & Fluffies Wiki
 Setting Up Github
 -------------
 
-Here are the basic steps to follow:
+> **Here are the basic steps to follow:**
 
 > - Step 1: Create a working Github repository
 > - Step 2: Create a branch for developers or give access to developers to be able to update and push commits
