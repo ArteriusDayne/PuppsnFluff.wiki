@@ -48,4 +48,4 @@ Installation link to Heroku CLI: https://devcenter.heroku.com/articles/heroku-cl
 
 Google Analytics snapshot - 20-Dec-2016 7:42 PM
 
-![](https://njit-wis.slack.com/messages/is421-101/files/F3GUR1PLL/)
+http://i68.tinypic.com/ajl7au.jpg
