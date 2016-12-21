@@ -44,3 +44,8 @@ Assuming Heroku CLI is installed:
 > - heroku run --app NAMEOFAPP php artisan db:seed
 
 Installation link to Heroku CLI: https://devcenter.heroku.com/articles/heroku-cli 
+
+
+Google Analytics snapshot - 20-Dec-2016 7:42 PM
+
+![](https://njit-wis.slack.com/messages/is421-101/files/F3GUR1PLL/)
